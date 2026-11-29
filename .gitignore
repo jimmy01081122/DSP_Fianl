@@ -1,0 +1,29 @@
+# Vivado & simulation build artifacts
+*.jou
+*.log
+*.str
+*.dcp
+*.wdb
+*.pb
+*.vcd
+*.fst
+.Xil/
+xsim.dir/
+vivado_pid*.str
+vivado_*.backup.*
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / temporary
+.DS_Store
+*.tmp
+tmp/

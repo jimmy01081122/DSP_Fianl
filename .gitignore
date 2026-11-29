@@ -1,6 +1,7 @@
 # Vivado & simulation build artifacts
 *.jou
 *.log
+!**/reports/xsim_*.log
 *.str
 *.dcp
 *.wdb

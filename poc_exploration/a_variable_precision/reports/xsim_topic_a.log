@@ -1,0 +1,62 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_a/a0_mac_par8.sv" into library work
+INFO: [VRFC 10-311] analyzing module a0_mac_par8
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_a/a1_mac_bitserial.sv" into library work
+INFO: [VRFC 10-311] analyzing module a1_mac_bitserial
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_a/a2_pe_composable.sv" into library work
+INFO: [VRFC 10-311] analyzing module a2_pe_composable
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_a/tb_topic_a.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_topic_a
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/AMD/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe -timescale 1ns/1ps tb_topic_a -s sim_snap 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.a0_mac_par8
+Compiling module work.a1_mac_bitserial
+Compiling module work.a2_pe_composable_default
+Compiling module work.tb_topic_a
+Built simulation snapshot sim_snap
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Nov 29 19:08:56 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/sim_snap/xsim_script.tcl
+# xsim {sim_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+CYCLE_METRIC variant=A0 prec=0 len=16 tx_cycles=18
+CYCLE_METRIC variant=A0 prec=0 len=64 tx_cycles=66
+CYCLE_METRIC variant=A0 prec=1 len=16 tx_cycles=18
+CYCLE_METRIC variant=A0 prec=1 len=64 tx_cycles=66
+CYCLE_METRIC variant=A0 prec=2 len=16 tx_cycles=18
+CYCLE_METRIC variant=A0 prec=2 len=64 tx_cycles=66
+CYCLE_METRIC variant=A1 prec=0 len=16 tx_cycles=129
+CYCLE_METRIC variant=A1 prec=0 len=64 tx_cycles=513
+CYCLE_METRIC variant=A1 prec=1 len=16 tx_cycles=65
+CYCLE_METRIC variant=A1 prec=1 len=64 tx_cycles=257
+CYCLE_METRIC variant=A1 prec=2 len=16 tx_cycles=33
+CYCLE_METRIC variant=A1 prec=2 len=64 tx_cycles=129
+CYCLE_METRIC variant=A2 prec=0 len=16 tx_cycles=19
+CYCLE_METRIC variant=A2 prec=0 len=64 tx_cycles=67
+CYCLE_METRIC variant=A2 prec=1 len=16 tx_cycles=7
+CYCLE_METRIC variant=A2 prec=1 len=64 tx_cycles=19
+CYCLE_METRIC variant=A2 prec=2 len=16 tx_cycles=4
+CYCLE_METRIC variant=A2 prec=2 len=64 tx_cycles=7
+SUMMARY A0 pass=656 fail=0
+SUMMARY A1 pass=656 fail=0
+SUMMARY A2 pass=656 fail=0
+TOPIC_A_SIM_PASS total_cases_per_variant=656
+$finish called at time : 1637736 ns : File "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_a/tb_topic_a.sv" Line 278
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov 29 19:08:58 2026...

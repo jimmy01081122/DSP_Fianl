@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # Safe WSL -> Windows Vivado 2025.2 XSim runner.
-# Usage: run_xsim.sh <run_name> <top_tb> <log_out> <sv_file1> [sv_file2 ...]
+# Usage: run_xsim.sh <run_name> <top_tb> <log_out> <file1> [file2 ...]
+# Files ending in .sv/.v are compiled by xvlog; other files (.hex/.mem/.txt) are staged into the run dir.
 set -euo pipefail
 
 if [[ $# -lt 4 ]]; then
-  echo "Usage: $0 <run_name> <top_tb> <log_out> <sv_file1> [sv_file2 ...]" >&2
+  echo "Usage: $0 <run_name> <top_tb> <log_out> <file1> [file2 ...]" >&2
   exit 2
 fi
 
@@ -12,7 +13,7 @@ RUN_NAME="$1"
 TOP_TB="$2"
 LOG_OUT="$3"
 shift 3
-SRC_FILES=("$@")
+INPUT_FILES=("$@")
 
 VIVADO_BIN_WIN='D:\AMD\2025.2\Vivado\bin'
 WIN_USER="${WIN_USER:-jimmy}"
@@ -25,10 +26,12 @@ rm -rf "$WIN_STAGE_WSL"
 mkdir -p "$WIN_STAGE_WSL" "/mnt/c/Users/${WIN_USER}/dsp_vivado_tmp/tmp"
 
 STAGE_SRCS=()
-for f in "${SRC_FILES[@]}"; do
+for f in "${INPUT_FILES[@]}"; do
   base="$(basename "$f")"
   cp "$f" "${WIN_STAGE_WSL}/${base}"
-  STAGE_SRCS+=("$base")
+  case "$base" in
+    *.sv|*.v|*.svh) STAGE_SRCS+=("$base") ;;
+  esac
 done
 
 CMD_FILE="${WIN_STAGE_WSL}/run.cmd"

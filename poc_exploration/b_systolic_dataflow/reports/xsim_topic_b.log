@@ -1,0 +1,54 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_b/b0_systolic_os.sv" into library work
+INFO: [VRFC 10-311] analyzing module pe_os
+INFO: [VRFC 10-311] analyzing module b0_systolic_os
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_b/b1_systolic_ws.sv" into library work
+INFO: [VRFC 10-311] analyzing module pe_ws
+INFO: [VRFC 10-311] analyzing module b1_systolic_ws
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_b/tb_topic_b.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_topic_b
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/AMD/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe -timescale 1ns/1ps tb_topic_b -s sim_snap 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.pe_os
+Compiling module work.b0_systolic_os_default
+Compiling module work.pe_ws
+Compiling module work.b1_systolic_ws_default
+Compiling module work.tb_topic_b
+Built simulation snapshot sim_snap
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Nov 29 19:16:23 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/sim_snap/xsim_script.tcl
+# xsim {sim_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+DATAFLOW_METRIC variant=B0_OS shape=4x4x4 total=15 compute=10 preload=0 drain=4 macs=64 buf_a_r=16 buf_b_r=16 buf_c_r=0 buf_c_w=16 pe_xfer=96
+DATAFLOW_METRIC variant=B1_WS_retain shape=4x4x4 total=15 compute=10 preload=4 drain=1 macs=64 buf_a_r=16 buf_b_r=16 buf_c_r=0 buf_c_w=16 pe_xfer=120
+DATAFLOW_METRIC variant=B0_OS shape=4x4x16 total=27 compute=22 preload=0 drain=4 macs=256 buf_a_r=64 buf_b_r=64 buf_c_r=0 buf_c_w=16 pe_xfer=384
+DATAFLOW_METRIC variant=B1_WS_retain shape=4x4x16 total=60 compute=40 preload=16 drain=4 macs=256 buf_a_r=64 buf_b_r=64 buf_c_r=48 buf_c_w=64 pe_xfer=576
+DATAFLOW_METRIC variant=B0_OS shape=8x8x8 total=76 compute=56 preload=0 drain=16 macs=512 buf_a_r=128 buf_b_r=128 buf_c_r=0 buf_c_w=64 pe_xfer=768
+DATAFLOW_METRIC variant=B1_WS_retain shape=8x8x8 total=76 compute=56 preload=16 drain=4 macs=512 buf_a_r=128 buf_b_r=64 buf_c_r=64 buf_c_w=128 pe_xfer=960
+DATAFLOW_METRIC variant=B1_WS_noretain shape=8x8x8 total=120 compute=80 preload=32 drain=8 macs=512 buf_a_r=128 buf_b_r=128 buf_c_r=64 buf_c_w=128 pe_xfer=1152
+DATAFLOW_METRIC variant=B0_OS shape=2x4x8 total=19 compute=14 preload=0 drain=4 macs=64 buf_a_r=16 buf_b_r=32 buf_c_r=0 buf_c_w=8 pe_xfer=144
+DATAFLOW_METRIC variant=B1_WS_retain shape=2x4x8 total=26 compute=16 preload=8 drain=2 macs=64 buf_a_r=16 buf_b_r=32 buf_c_r=8 buf_c_w=16 pe_xfer=192
+SUMMARY B0_OS pass=420 fail=0
+SUMMARY B1_WS_retain pass=420 fail=0
+SUMMARY B1_WS_noretain pass=105 fail=0
+TOPIC_B_SIM_PASS total_cases_per_variant=420
+$finish called at time : 858954 ns : File "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_b/tb_topic_b.sv" Line 226
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov 29 19:16:25 2026...

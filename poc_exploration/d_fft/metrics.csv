@@ -1,0 +1,4 @@
+variant,N,butterflies,nontrivial_cmult_stages,buffer_complex_words,first_out_cyc,full_frame_cyc,frame_ii_cyc,m_complex_samples_per_s,m_frames_per_s,rmse_non_sat,max_err_non_sat,snr_non_sat_db,rmse_all,max_err_all,snr_all_db,lut,ff,dsp,bram36_equiv,wns_ns
+D0_folded,16,1,1,16,54,69,69,NA,NA,2.512493e-05,7.302929e-05,76.98,2.058850e-03,1.457349e-02,39.31,2265,660,4,0.0,-3.575
+D1_stage_pipe,16,4,2,160,82,97,16,NA,NA,2.512493e-05,7.302929e-05,76.98,2.058850e-03,1.457349e-02,39.31,4257,5514,8,0.0,-3.985
+D2_r2sdf,16,4,2,47,39,54,16,NA,NA,2.512493e-05,7.302929e-05,76.98,2.058850e-03,1.457349e-02,39.31,1219,1788,8,0.0,-2.494

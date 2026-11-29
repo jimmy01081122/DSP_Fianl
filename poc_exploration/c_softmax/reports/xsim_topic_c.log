@@ -1,0 +1,47 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_c/softmax_exp_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_c/softmax_core.sv" into library work
+INFO: [VRFC 10-311] analyzing module softmax_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_c/tb_topic_c.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_topic_c
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/AMD/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe -timescale 1ns/1ps tb_topic_c -s sim_snap 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.softmax_exp_pkg
+Compiling module work.softmax_core(EXP_MODE=0)
+Compiling module work.softmax_core_default
+Compiling module work.softmax_core(EXP_MODE=2)
+Compiling module work.softmax_core(EXP_MODE=3)
+Compiling module work.softmax_core(EXP_MODE=4)
+Compiling module work.tb_topic_c
+Built simulation snapshot sim_snap
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Nov 29 19:17:17 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/sim_snap/xsim_script.tcl
+# xsim {sim_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+LATENCY_METRIC N=16 first_out_cyc=51 full_vec_cyc=306
+SUMMARY LUT64  pass=110 fail=0
+SUMMARY LUT256 pass=110 fail=0
+SUMMARY PWL4   pass=110 fail=0
+SUMMARY PWL8   pass=110 fail=0
+SUMMARY PWL16  pass=110 fail=0
+TOPIC_C_SIM_PASS total_vectors_per_cfg=110
+$finish called at time : 337756 ns : File "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_c/tb_topic_c.sv" Line 124
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov 29 19:17:19 2026...

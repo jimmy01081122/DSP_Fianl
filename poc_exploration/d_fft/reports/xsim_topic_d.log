@@ -1,0 +1,59 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_d/fft_bf2_dif.sv" into library work
+INFO: [VRFC 10-311] analyzing module fft_bf2_dif
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_d/fft_bf2_dif_pipe.sv" into library work
+INFO: [VRFC 10-311] analyzing module fft_bf2_dif_pipe
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_d/d0_fft16_folded.sv" into library work
+INFO: [VRFC 10-311] analyzing module d0_fft16_folded
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_d/d1_fft16_stage_pipe.sv" into library work
+INFO: [VRFC 10-311] analyzing module d1_fft16_stage_pipe
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_d/d2_fft16_r2sdf.sv" into library work
+INFO: [VRFC 10-311] analyzing module r2sdf_stage_pipe
+INFO: [VRFC 10-311] analyzing module r2sdf_stage_trivial
+INFO: [VRFC 10-311] analyzing module d2_fft16_r2sdf
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_d/tb_topic_d.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_topic_d
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/AMD/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe -timescale 1ns/1ps tb_topic_d -s sim_snap 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.fft_bf2_dif_pipe
+Compiling module work.d0_fft16_folded
+Compiling module work.d1_fft16_stage_pipe_default
+Compiling module work.r2sdf_stage_pipe_default
+Compiling module work.r2sdf_stage_pipe(STAGE_S=1)
+Compiling module work.fft_bf2_dif
+Compiling module work.r2sdf_stage_trivial_default
+Compiling module work.r2sdf_stage_trivial(STAGE_S=3)
+Compiling module work.d2_fft16_r2sdf
+Compiling module work.tb_topic_d
+Built simulation snapshot sim_snap
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Nov 29 19:32:08 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/sim_snap/xsim_script.tcl
+# xsim {sim_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+FFT_METRIC variant=D0_folded     first_out_cyc=54 full_frame_cyc=69 frame_ii_cyc=69
+FFT_METRIC variant=D1_stage_pipe first_out_cyc=82 full_frame_cyc=97 frame_ii_cyc=16
+FFT_METRIC variant=D2_r2sdf      first_out_cyc=39 full_frame_cyc=54 frame_ii_cyc=16
+SUMMARY D0 pass=110 fail=0
+SUMMARY D1 pass=110 fail=0
+SUMMARY D2 pass=110 fail=0
+TOPIC_D_SIM_PASS total_frames_per_variant=110
+$finish called at time : 94465 ns : File "C:/Users/jimmy/dsp_vivado_tmp/xsim_topic_d/tb_topic_d.sv" Line 202
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov 29 19:32:10 2026...
